@@ -15,7 +15,7 @@
     "priceBasis": "Card price before shipping and tax; only confirmed in-stock variants count."
   },
   "meta": {
-    "lastChecked": "2026-12-16T03:40:23+00:00",
+    "lastChecked": "2026-12-16T14:50:35+00:00",
     "successfulStores": 7,
     "totalStores": 8,
     "matchingOffers": 0,
@@ -28,7 +28,7 @@
       "id": "enter-the-battlefield",
       "name": "Enter The Battlefield",
       "url": "https://enterthebattlefield.ca",
-      "checkedAt": "2026-12-16T03:40:23+00:00",
+      "checkedAt": "2026-12-16T14:50:35+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (5 variant(s))",
       "offers": [
@@ -45,7 +45,7 @@
       "id": "401-games",
       "name": "401 Games",
       "url": "https://store.401games.ca",
-      "checkedAt": "2026-12-16T03:40:23+00:00",
+      "checkedAt": "2026-12-16T14:50:35+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (2 variant(s))",
       "offers": [
@@ -59,7 +59,7 @@
       "id": "face-to-face",
       "name": "Face to Face Games",
       "url": "https://facetofacegames.com",
-      "checkedAt": "2026-12-16T03:40:23+00:00",
+      "checkedAt": "2026-12-16T14:50:35+00:00",
       "status": "no_match",
       "message": "No exact alternate-art EB05-010 listing found in bounded search",
       "offers": [],
@@ -70,7 +70,7 @@
       "id": "hobbiesville",
       "name": "Hobbiesville",
       "url": "https://hobbiesville.com",
-      "checkedAt": "2026-12-16T03:40:23+00:00",
+      "checkedAt": "2026-12-16T14:50:35+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (3 variant(s))",
       "offers": [
@@ -85,7 +85,7 @@
       "id": "kanzen-games",
       "name": "Kanzen Games",
       "url": "https://kanzengames.com",
-      "checkedAt": "2026-12-16T03:40:23+00:00",
+      "checkedAt": "2026-12-16T14:50:35+00:00",
       "status": "no_match",
       "message": "No exact alternate-art EB05-010 listing found in bounded search",
       "offers": [],
@@ -96,7 +96,7 @@
       "id": "deck-out-gaming",
       "name": "Deck Out Gaming",
       "url": "https://deckoutgaming.ca",
-      "checkedAt": "2026-12-16T03:40:23+00:00",
+      "checkedAt": "2026-12-16T14:50:35+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (4 variant(s))",
       "offers": [
@@ -112,7 +112,7 @@
       "id": "hairy-tarantula",
       "name": "Hairy Tarantula",
       "url": "https://hairyt.com",
-      "checkedAt": "2026-12-16T03:40:23+00:00",
+      "checkedAt": "2026-12-16T14:50:35+00:00",
       "status": "no_match",
       "message": "No exact alternate-art EB05-010 listing found in bounded search",
       "offers": [],
@@ -123,7 +123,7 @@
       "id": "dollys",
       "name": "Dolly's",
       "url": "https://dollys.ca",
-      "checkedAt": "2026-12-16T03:40:23+00:00",
+      "checkedAt": "2026-12-16T14:50:35+00:00",
       "status": "error",
       "message": "Public store check unavailable (HTTP 404); price/stock unverified",
       "offers": [],
@@ -148,17 +148,17 @@
       "condition": "Damaged",
       "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606859947",
       "currency": "CAD",
-      "price": 11.0,
+      "price": 12.0,
       "inStock": false,
       "firstSeen": "2026-12-12T17:59:32+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 11.0,
       "minPrice": 11.0,
-      "changed": false,
+      "changed": true,
       "dropAmount": null,
       "history": [
         {
@@ -189,6 +189,11 @@
         {
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 11.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 12.0,
           "inStock": false
         }
       ]
@@ -201,17 +206,17 @@
       "condition": "Heavily Played",
       "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606827179",
       "currency": "CAD",
-      "price": 18.5,
+      "price": 20.0,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 18.5,
       "minPrice": 10.0,
-      "changed": false,
+      "changed": true,
       "dropAmount": null,
       "history": [
         {
@@ -622,6 +627,11 @@
         {
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 18.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 20.0,
           "inStock": false
         }
       ]
@@ -634,18 +644,18 @@
       "condition": "Heavily Played",
       "url": "https://deckoutgaming.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=56883025314164",
       "currency": "CAD",
-      "price": 21.29,
+      "price": 20.59,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 21.29,
-      "minPrice": 21.29,
-      "changed": false,
-      "dropAmount": null,
+      "minPrice": 20.59,
+      "changed": true,
+      "dropAmount": 0.7,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -996,6 +1006,11 @@
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 21.29,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 20.59,
+          "inStock": false
         }
       ]
     },
@@ -1007,17 +1022,17 @@
       "condition": "MP",
       "url": "https://hobbiesville.com/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=50685878599818",
       "currency": "CAD",
-      "price": 21.94,
+      "price": 23.89,
       "inStock": false,
       "firstSeen": "2026-11-18T02:51:27+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 21.94,
       "minPrice": 21.94,
-      "changed": false,
+      "changed": true,
       "dropAmount": null,
       "history": [
         {
@@ -1359,6 +1374,11 @@
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 21.94,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 23.89,
+          "inStock": false
         }
       ]
     },
@@ -1370,17 +1390,17 @@
       "condition": "Moderately Played",
       "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606794411",
       "currency": "CAD",
-      "price": 22.0,
+      "price": 24.0,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 22.0,
       "minPrice": 22.0,
-      "changed": false,
+      "changed": true,
       "dropAmount": null,
       "history": [
         {
@@ -1791,6 +1811,11 @@
         {
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 22.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 24.0,
           "inStock": false
         }
       ]
@@ -1806,7 +1831,7 @@
       "price": 25.35,
       "inStock": false,
       "firstSeen": "2026-11-19T01:27:24+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/1704/1809/files/722644_in_1000x1000_b3ad6135-ce0d-49f7-be32-3942899747b0.jpg?v=1794334349",
       "eligible": false,
@@ -2140,801 +2165,10 @@
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 25.35,
           "inStock": false
-        }
-      ]
-    },
-    {
-      "id": "7b1209d83f1271d5fdd1",
-      "storeId": "hobbiesville",
-      "title": "Nico Robin (010) (Alternate Art) (EB05-010) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
-      "variant": "LP",
-      "condition": "LP",
-      "url": "https://hobbiesville.com/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=50685878567050",
-      "currency": "CAD",
-      "price": 28.69,
-      "inStock": false,
-      "firstSeen": "2026-11-18T02:51:27+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
-      "stale": false,
-      "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
-      "eligible": false,
-      "belowThreshold": false,
-      "previousPrice": 28.69,
-      "minPrice": 28.69,
-      "changed": false,
-      "dropAmount": null,
-      "history": [
-        {
-          "checkedAt": "2026-11-18T02:51:27+00:00",
-          "price": 43.99,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-18T11:30:24+00:00",
-          "price": 43.99,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-18T19:34:18+00:00",
-          "price": 43.99,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-19T01:27:24+00:00",
-          "price": 44.41,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-19T09:28:32+00:00",
-          "price": 44.41,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-19T18:38:44+00:00",
-          "price": 44.41,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-20T00:54:00+00:00",
-          "price": 44.41,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-20T08:27:43+00:00",
-          "price": 43.77,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-20T17:15:03+00:00",
-          "price": 43.77,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-20T23:19:38+00:00",
-          "price": 43.77,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-21T04:16:04+00:00",
-          "price": 43.14,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-21T12:58:34+00:00",
-          "price": 43.14,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-21T20:03:33+00:00",
-          "price": 43.14,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-22T00:17:42+00:00",
-          "price": 43.14,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-22T07:25:12+00:00",
-          "price": 43.14,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-22T15:39:18+00:00",
-          "price": 41.86,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-22T21:14:48+00:00",
-          "price": 41.86,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-23T01:57:27+00:00",
-          "price": 41.86,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-23T10:40:25+00:00",
-          "price": 41.65,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-23T22:13:45+00:00",
-          "price": 41.65,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-24T06:21:39+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-24T18:15:48+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-25T02:45:28+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-25T12:42:25+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-25T21:58:44+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-26T04:06:30+00:00",
-          "price": 40.16,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-26T13:48:26+00:00",
-          "price": 40.16,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-26T22:56:15+00:00",
-          "price": 40.16,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-27T04:57:04+00:00",
-          "price": 40.16,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-27T14:57:11+00:00",
-          "price": 37.4,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-27T23:24:14+00:00",
-          "price": 37.4,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-28T04:56:41+00:00",
-          "price": 37.4,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-28T14:06:58+00:00",
-          "price": 37.4,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-28T21:41:34+00:00",
-          "price": 37.4,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-29T02:37:42+00:00",
-          "price": 41.23,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-29T10:57:05+00:00",
-          "price": 41.23,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-29T19:10:58+00:00",
-          "price": 41.23,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-30T01:18:00+00:00",
-          "price": 41.23,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-30T10:33:01+00:00",
-          "price": 38.89,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-30T23:39:38+00:00",
-          "price": 38.89,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-01T12:11:04+00:00",
-          "price": 38.89,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-02T10:46:10+00:00",
-          "price": 41.01,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-03T13:18:10+00:00",
-          "price": 41.01,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-04T08:23:02+00:00",
-          "price": 42.29,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-04T17:23:53+00:00",
-          "price": 42.29,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-05T00:09:08+00:00",
-          "price": 42.29,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-05T07:33:54+00:00",
-          "price": 42.29,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-05T16:33:50+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-05T22:48:49+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-06T03:53:22+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-06T13:18:21+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-06T21:28:42+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-07T02:52:31+00:00",
-          "price": 40.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-07T13:06:42+00:00",
-          "price": 37.4,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-08T02:55:47+00:00",
-          "price": 37.4,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-08T14:13:53+00:00",
-          "price": 37.4,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-09T00:57:19+00:00",
-          "price": 36.34,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-09T12:40:19+00:00",
-          "price": 36.34,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-10T03:37:23+00:00",
-          "price": 36.34,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-10T18:52:28+00:00",
-          "price": 36.34,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-11T09:42:08+00:00",
-          "price": 36.34,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-12T02:51:20+00:00",
-          "price": 36.34,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-12T17:59:32+00:00",
-          "price": 28.69,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-13T07:30:35+00:00",
-          "price": 28.69,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-13T23:05:48+00:00",
-          "price": 28.69,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-14T10:39:53+00:00",
-          "price": 28.69,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-15T07:56:36+00:00",
-          "price": 28.69,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-16T03:40:23+00:00",
-          "price": 28.69,
-          "inStock": false
-        }
-      ]
-    },
-    {
-      "id": "90b0e3fbd6b543e44cee",
-      "storeId": "enter-the-battlefield",
-      "title": "Nico Robin (010) (Alternate Art) (EB05-010) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
-      "variant": "Lightly Played",
-      "condition": "Lightly Played",
-      "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606761643",
-      "currency": "CAD",
-      "price": 29.5,
-      "inStock": false,
-      "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
-      "stale": false,
-      "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
-      "eligible": false,
-      "belowThreshold": false,
-      "previousPrice": 29.5,
-      "minPrice": 29.5,
-      "changed": false,
-      "dropAmount": null,
-      "history": [
-        {
-          "checkedAt": "2026-11-14T13:01:20+00:00",
-          "price": 44.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-14T13:04:29+00:00",
-          "price": 44.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-14T18:43:01+00:00",
-          "price": 44.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-14T22:44:50+00:00",
-          "price": 44.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-15T02:35:23+00:00",
-          "price": 42.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-15T09:52:12+00:00",
-          "price": 42.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-15T17:01:25+00:00",
-          "price": 42.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-15T21:43:31+00:00",
-          "price": 42.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-16T01:56:30+00:00",
-          "price": 40.95,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-16T09:31:12+00:00",
-          "price": 40.95,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-16T19:49:17+00:00",
-          "price": 40.95,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-17T02:54:40+00:00",
-          "price": 40.95,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-17T11:43:28+00:00",
-          "price": 40.95,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-17T20:49:14+00:00",
-          "price": 40.95,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-18T02:51:27+00:00",
-          "price": 40.95,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-18T11:30:24+00:00",
-          "price": 39.9,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-18T19:34:18+00:00",
-          "price": 39.9,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-19T01:27:24+00:00",
-          "price": 40.25,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-19T09:28:32+00:00",
-          "price": 40.25,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-19T18:38:44+00:00",
-          "price": 40.25,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-20T00:54:00+00:00",
-          "price": 39.55,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-20T08:27:43+00:00",
-          "price": 39.55,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-20T17:15:03+00:00",
-          "price": 39.55,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-20T23:19:38+00:00",
-          "price": 39.55,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-21T04:16:04+00:00",
-          "price": 39.2,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-21T12:58:34+00:00",
-          "price": 39.2,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-21T20:03:33+00:00",
-          "price": 39.2,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-22T00:17:42+00:00",
-          "price": 39.2,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-22T07:25:12+00:00",
-          "price": 39.2,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-22T15:39:18+00:00",
-          "price": 39.2,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-22T21:14:48+00:00",
-          "price": 39.2,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-23T01:57:27+00:00",
-          "price": 37.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-23T10:40:25+00:00",
-          "price": 37.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-23T22:13:45+00:00",
-          "price": 37.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-24T06:21:39+00:00",
-          "price": 37.8,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-24T18:15:48+00:00",
-          "price": 37.1,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-25T02:45:28+00:00",
-          "price": 37.1,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-25T12:42:25+00:00",
-          "price": 37.1,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-25T21:58:44+00:00",
-          "price": 37.1,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-26T04:06:30+00:00",
-          "price": 37.1,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-26T13:48:26+00:00",
-          "price": 35.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-26T22:56:15+00:00",
-          "price": 35.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-27T04:57:04+00:00",
-          "price": 35.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-27T14:57:11+00:00",
-          "price": 35.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-27T23:24:14+00:00",
-          "price": 35.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-28T04:56:41+00:00",
-          "price": 35.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-28T14:06:58+00:00",
-          "price": 37.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-28T21:41:34+00:00",
-          "price": 37.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-29T02:37:42+00:00",
-          "price": 37.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-29T10:57:05+00:00",
-          "price": 37.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-29T19:10:58+00:00",
-          "price": 37.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-30T01:18:00+00:00",
-          "price": 37.45,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-30T10:33:01+00:00",
-          "price": 35.35,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-11-30T23:39:38+00:00",
-          "price": 35.35,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-01T12:11:04+00:00",
-          "price": 35.35,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-02T10:46:10+00:00",
-          "price": 35.35,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-03T13:18:10+00:00",
-          "price": 38.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-04T08:23:02+00:00",
-          "price": 38.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-04T17:23:53+00:00",
-          "price": 38.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-05T00:09:08+00:00",
-          "price": 38.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-05T07:33:54+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-05T16:33:50+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-05T22:48:49+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-06T03:53:22+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-06T13:18:21+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-06T21:28:42+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-07T02:52:31+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-07T13:06:42+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-08T02:55:47+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-08T14:13:53+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-09T00:57:19+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-09T12:40:19+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-10T03:37:23+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-10T18:52:28+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-11T09:42:08+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-12T02:51:20+00:00",
-          "price": 37.0,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-12T17:59:32+00:00",
-          "price": 29.5,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-13T07:30:35+00:00",
-          "price": 29.5,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-13T23:05:48+00:00",
-          "price": 29.5,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-14T10:39:53+00:00",
-          "price": 29.5,
-          "inStock": false
-        },
-        {
-          "checkedAt": "2026-12-15T07:56:36+00:00",
-          "price": 29.5,
-          "inStock": false
         },
         {
-          "checkedAt": "2026-12-16T03:40:23+00:00",
-          "price": 29.5,
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 25.35,
           "inStock": false
         }
       ]
@@ -2947,18 +2181,18 @@
       "condition": "Moderately Played",
       "url": "https://deckoutgaming.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=56883025281396",
       "currency": "CAD",
-      "price": 29.69,
+      "price": 28.79,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 29.69,
-      "minPrice": 29.69,
-      "changed": false,
-      "dropAmount": null,
+      "minPrice": 28.79,
+      "changed": true,
+      "dropAmount": 0.9,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -3309,368 +2543,816 @@
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 29.69,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 28.79,
+          "inStock": false
         }
       ]
     },
     {
-      "id": "77e1490db5b4b3c21e60",
+      "id": "7b1209d83f1271d5fdd1",
       "storeId": "hobbiesville",
       "title": "Nico Robin (010) (Alternate Art) (EB05-010) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
-      "variant": "NM",
-      "condition": "NM",
-      "url": "https://hobbiesville.com/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=50685878534282",
+      "variant": "LP",
+      "condition": "LP",
+      "url": "https://hobbiesville.com/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=50685878567050",
       "currency": "CAD",
-      "price": 33.75,
+      "price": 31.24,
       "inStock": false,
       "firstSeen": "2026-11-18T02:51:27+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 33.75,
-      "minPrice": 33.75,
-      "changed": false,
+      "previousPrice": 28.69,
+      "minPrice": 28.69,
+      "changed": true,
       "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-18T02:51:27+00:00",
-          "price": 51.75,
+          "price": 43.99,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-18T11:30:24+00:00",
-          "price": 51.75,
+          "price": 43.99,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-18T19:34:18+00:00",
-          "price": 51.75,
+          "price": 43.99,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-19T01:27:24+00:00",
-          "price": 52.25,
+          "price": 44.41,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-19T09:28:32+00:00",
-          "price": 52.25,
+          "price": 44.41,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-19T18:38:44+00:00",
-          "price": 52.25,
+          "price": 44.41,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-20T00:54:00+00:00",
-          "price": 52.25,
+          "price": 44.41,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-20T08:27:43+00:00",
-          "price": 51.5,
+          "price": 43.77,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-20T17:15:03+00:00",
-          "price": 51.5,
+          "price": 43.77,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-20T23:19:38+00:00",
-          "price": 51.5,
+          "price": 43.77,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-21T04:16:04+00:00",
-          "price": 50.75,
+          "price": 43.14,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-21T12:58:34+00:00",
-          "price": 50.75,
+          "price": 43.14,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-21T20:03:33+00:00",
-          "price": 50.75,
+          "price": 43.14,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-22T00:17:42+00:00",
-          "price": 50.75,
+          "price": 43.14,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-22T07:25:12+00:00",
-          "price": 50.75,
+          "price": 43.14,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-22T15:39:18+00:00",
-          "price": 49.25,
+          "price": 41.86,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-22T21:14:48+00:00",
-          "price": 49.25,
+          "price": 41.86,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-23T01:57:27+00:00",
-          "price": 49.25,
+          "price": 41.86,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-23T10:40:25+00:00",
-          "price": 49.0,
+          "price": 41.65,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-23T22:13:45+00:00",
-          "price": 49.0,
+          "price": 41.65,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-24T06:21:39+00:00",
-          "price": 48.0,
+          "price": 40.8,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-24T18:15:48+00:00",
-          "price": 48.0,
+          "price": 40.8,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-25T02:45:28+00:00",
-          "price": 48.0,
+          "price": 40.8,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-25T12:42:25+00:00",
-          "price": 48.0,
+          "price": 40.8,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-25T21:58:44+00:00",
-          "price": 48.0,
+          "price": 40.8,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-26T04:06:30+00:00",
-          "price": 47.25,
+          "price": 40.16,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-26T13:48:26+00:00",
-          "price": 47.25,
+          "price": 40.16,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-26T22:56:15+00:00",
-          "price": 47.25,
+          "price": 40.16,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-27T04:57:04+00:00",
-          "price": 47.25,
+          "price": 40.16,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-27T14:57:11+00:00",
-          "price": 44.0,
+          "price": 37.4,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-27T23:24:14+00:00",
-          "price": 44.0,
+          "price": 37.4,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-28T04:56:41+00:00",
-          "price": 44.0,
+          "price": 37.4,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-28T14:06:58+00:00",
-          "price": 44.0,
+          "price": 37.4,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-28T21:41:34+00:00",
-          "price": 44.0,
+          "price": 37.4,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-29T02:37:42+00:00",
-          "price": 48.5,
+          "price": 41.23,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-29T10:57:05+00:00",
-          "price": 48.5,
+          "price": 41.23,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-29T19:10:58+00:00",
-          "price": 48.5,
+          "price": 41.23,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-30T01:18:00+00:00",
-          "price": 48.5,
+          "price": 41.23,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-30T10:33:01+00:00",
-          "price": 45.75,
+          "price": 38.89,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-30T23:39:38+00:00",
-          "price": 45.75,
+          "price": 38.89,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-01T12:11:04+00:00",
-          "price": 45.75,
+          "price": 38.89,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-02T10:46:10+00:00",
-          "price": 48.25,
+          "price": 41.01,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-03T13:18:10+00:00",
-          "price": 48.25,
+          "price": 41.01,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-04T08:23:02+00:00",
-          "price": 49.75,
+          "price": 42.29,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-04T17:23:53+00:00",
-          "price": 49.75,
+          "price": 42.29,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-05T00:09:08+00:00",
-          "price": 49.75,
+          "price": 42.29,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-05T07:33:54+00:00",
-          "price": 49.75,
+          "price": 42.29,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-05T16:33:50+00:00",
-          "price": 48.0,
+          "price": 40.8,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-05T22:48:49+00:00",
-          "price": 48.0,
+          "price": 40.8,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-06T03:53:22+00:00",
-          "price": 48.0,
-          "inStock": true
+          "price": 40.8,
+          "inStock": false
         },
         {
           "checkedAt": "2026-12-06T13:18:21+00:00",
-          "price": 48.0,
-          "inStock": true
+          "price": 40.8,
+          "inStock": false
         },
         {
           "checkedAt": "2026-12-06T21:28:42+00:00",
-          "price": 48.0,
+          "price": 40.8,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-07T02:52:31+00:00",
-          "price": 48.0,
+          "price": 40.8,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-07T13:06:42+00:00",
-          "price": 44.0,
+          "price": 37.4,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-08T02:55:47+00:00",
-          "price": 44.0,
+          "price": 37.4,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-08T14:13:53+00:00",
-          "price": 44.0,
+          "price": 37.4,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-09T00:57:19+00:00",
-          "price": 42.75,
+          "price": 36.34,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-09T12:40:19+00:00",
-          "price": 42.75,
+          "price": 36.34,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-10T03:37:23+00:00",
-          "price": 42.75,
+          "price": 36.34,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-10T18:52:28+00:00",
-          "price": 42.75,
+          "price": 36.34,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-11T09:42:08+00:00",
-          "price": 42.75,
+          "price": 36.34,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-12T02:51:20+00:00",
-          "price": 42.75,
+          "price": 36.34,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-12T17:59:32+00:00",
-          "price": 33.75,
+          "price": 28.69,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-13T07:30:35+00:00",
-          "price": 33.75,
+          "price": 28.69,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-13T23:05:48+00:00",
-          "price": 33.75,
+          "price": 28.69,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-14T10:39:53+00:00",
-          "price": 33.75,
+          "price": 28.69,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-15T07:56:36+00:00",
-          "price": 33.75,
+          "price": 28.69,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-16T03:40:23+00:00",
-          "price": 33.75,
+          "price": 28.69,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 31.24,
+          "inStock": false
+        }
+      ]
+    },
+    {
+      "id": "90b0e3fbd6b543e44cee",
+      "storeId": "enter-the-battlefield",
+      "title": "Nico Robin (010) (Alternate Art) (EB05-010) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
+      "variant": "Lightly Played",
+      "condition": "Lightly Played",
+      "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606761643",
+      "currency": "CAD",
+      "price": 32.5,
+      "inStock": false,
+      "firstSeen": "2026-11-14T13:01:20+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
+      "stale": false,
+      "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
+      "eligible": false,
+      "belowThreshold": false,
+      "previousPrice": 29.5,
+      "minPrice": 29.5,
+      "changed": true,
+      "dropAmount": null,
+      "history": [
+        {
+          "checkedAt": "2026-11-14T13:01:20+00:00",
+          "price": 44.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-14T13:04:29+00:00",
+          "price": 44.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-14T18:43:01+00:00",
+          "price": 44.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-14T22:44:50+00:00",
+          "price": 44.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-15T02:35:23+00:00",
+          "price": 42.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-15T09:52:12+00:00",
+          "price": 42.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-15T17:01:25+00:00",
+          "price": 42.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-15T21:43:31+00:00",
+          "price": 42.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-16T01:56:30+00:00",
+          "price": 40.95,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-16T09:31:12+00:00",
+          "price": 40.95,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-16T19:49:17+00:00",
+          "price": 40.95,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-17T02:54:40+00:00",
+          "price": 40.95,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-17T11:43:28+00:00",
+          "price": 40.95,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-17T20:49:14+00:00",
+          "price": 40.95,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-18T02:51:27+00:00",
+          "price": 40.95,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-18T11:30:24+00:00",
+          "price": 39.9,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-18T19:34:18+00:00",
+          "price": 39.9,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-19T01:27:24+00:00",
+          "price": 40.25,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-19T09:28:32+00:00",
+          "price": 40.25,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-19T18:38:44+00:00",
+          "price": 40.25,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-20T00:54:00+00:00",
+          "price": 39.55,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-20T08:27:43+00:00",
+          "price": 39.55,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-20T17:15:03+00:00",
+          "price": 39.55,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-20T23:19:38+00:00",
+          "price": 39.55,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-21T04:16:04+00:00",
+          "price": 39.2,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-21T12:58:34+00:00",
+          "price": 39.2,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-21T20:03:33+00:00",
+          "price": 39.2,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-22T00:17:42+00:00",
+          "price": 39.2,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-22T07:25:12+00:00",
+          "price": 39.2,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-22T15:39:18+00:00",
+          "price": 39.2,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-22T21:14:48+00:00",
+          "price": 39.2,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-23T01:57:27+00:00",
+          "price": 37.8,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-23T10:40:25+00:00",
+          "price": 37.8,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-23T22:13:45+00:00",
+          "price": 37.8,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-24T06:21:39+00:00",
+          "price": 37.8,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-24T18:15:48+00:00",
+          "price": 37.1,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-25T02:45:28+00:00",
+          "price": 37.1,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-25T12:42:25+00:00",
+          "price": 37.1,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-25T21:58:44+00:00",
+          "price": 37.1,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-26T04:06:30+00:00",
+          "price": 37.1,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-26T13:48:26+00:00",
+          "price": 35.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-26T22:56:15+00:00",
+          "price": 35.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-27T04:57:04+00:00",
+          "price": 35.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-27T14:57:11+00:00",
+          "price": 35.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-27T23:24:14+00:00",
+          "price": 35.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-28T04:56:41+00:00",
+          "price": 35.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-28T14:06:58+00:00",
+          "price": 37.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-28T21:41:34+00:00",
+          "price": 37.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-29T02:37:42+00:00",
+          "price": 37.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-29T10:57:05+00:00",
+          "price": 37.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-29T19:10:58+00:00",
+          "price": 37.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-30T01:18:00+00:00",
+          "price": 37.45,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-30T10:33:01+00:00",
+          "price": 35.35,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-30T23:39:38+00:00",
+          "price": 35.35,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-01T12:11:04+00:00",
+          "price": 35.35,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-02T10:46:10+00:00",
+          "price": 35.35,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-03T13:18:10+00:00",
+          "price": 38.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-04T08:23:02+00:00",
+          "price": 38.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-04T17:23:53+00:00",
+          "price": 38.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-05T00:09:08+00:00",
+          "price": 38.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-05T07:33:54+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-05T16:33:50+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-05T22:48:49+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-06T03:53:22+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-06T13:18:21+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-06T21:28:42+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-07T02:52:31+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-07T13:06:42+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-08T02:55:47+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-08T14:13:53+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-09T00:57:19+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-09T12:40:19+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-10T03:37:23+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-10T18:52:28+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-11T09:42:08+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-12T02:51:20+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-12T17:59:32+00:00",
+          "price": 29.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-13T07:30:35+00:00",
+          "price": 29.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-13T23:05:48+00:00",
+          "price": 29.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-14T10:39:53+00:00",
+          "price": 29.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-15T07:56:36+00:00",
+          "price": 29.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T03:40:23+00:00",
+          "price": 29.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 32.5,
           "inStock": false
         }
       ]
@@ -3683,18 +3365,18 @@
       "condition": "Lightly Played",
       "url": "https://deckoutgaming.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=56883025248628",
       "currency": "CAD",
-      "price": 36.09,
+      "price": 34.99,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 36.09,
-      "minPrice": 36.09,
-      "changed": false,
-      "dropAmount": null,
+      "minPrice": 34.99,
+      "changed": true,
+      "dropAmount": 1.1,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -4044,439 +3726,379 @@
         {
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 36.09,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 34.99,
           "inStock": false
         }
       ]
     },
     {
-      "id": "838c8ebd2c12b419e101",
-      "storeId": "enter-the-battlefield",
+      "id": "77e1490db5b4b3c21e60",
+      "storeId": "hobbiesville",
       "title": "Nico Robin (010) (Alternate Art) (EB05-010) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
-      "variant": "Near Mint",
-      "condition": "Near Mint",
-      "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606728875",
+      "variant": "NM",
+      "condition": "NM",
+      "url": "https://hobbiesville.com/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=50685878534282",
       "currency": "CAD",
-      "price": 37.0,
+      "price": 36.75,
       "inStock": false,
-      "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "firstSeen": "2026-11-18T02:51:27+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
-      "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
+      "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 37.0,
-      "minPrice": 37.0,
-      "changed": false,
+      "previousPrice": 33.75,
+      "minPrice": 33.75,
+      "changed": true,
       "dropAmount": null,
       "history": [
         {
-          "checkedAt": "2026-11-14T13:01:20+00:00",
-          "price": 63.5,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-14T13:04:29+00:00",
-          "price": 63.5,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-14T18:43:01+00:00",
-          "price": 63.5,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-14T22:44:50+00:00",
-          "price": 63.5,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-15T02:35:23+00:00",
-          "price": 60.0,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-15T09:52:12+00:00",
-          "price": 60.0,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-15T17:01:25+00:00",
-          "price": 60.0,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-15T21:43:31+00:00",
-          "price": 60.0,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-16T01:56:30+00:00",
-          "price": 58.5,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-16T09:31:12+00:00",
-          "price": 58.5,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-16T19:49:17+00:00",
-          "price": 58.5,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-17T02:54:40+00:00",
-          "price": 58.5,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-17T11:43:28+00:00",
-          "price": 58.5,
-          "inStock": true
-        },
-        {
-          "checkedAt": "2026-11-17T20:49:14+00:00",
-          "price": 58.5,
-          "inStock": true
-        },
-        {
           "checkedAt": "2026-11-18T02:51:27+00:00",
-          "price": 58.5,
-          "inStock": true
+          "price": 51.75,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-18T11:30:24+00:00",
-          "price": 57.0,
-          "inStock": true
+          "price": 51.75,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-18T19:34:18+00:00",
-          "price": 57.0,
-          "inStock": true
+          "price": 51.75,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-19T01:27:24+00:00",
-          "price": 57.5,
-          "inStock": true
+          "price": 52.25,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-19T09:28:32+00:00",
-          "price": 57.5,
-          "inStock": true
+          "price": 52.25,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-19T18:38:44+00:00",
-          "price": 57.5,
-          "inStock": true
+          "price": 52.25,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-20T00:54:00+00:00",
-          "price": 56.5,
-          "inStock": true
+          "price": 52.25,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-20T08:27:43+00:00",
-          "price": 56.5,
-          "inStock": true
+          "price": 51.5,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-20T17:15:03+00:00",
-          "price": 56.5,
-          "inStock": true
+          "price": 51.5,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-20T23:19:38+00:00",
-          "price": 56.5,
-          "inStock": true
+          "price": 51.5,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-21T04:16:04+00:00",
-          "price": 56.0,
-          "inStock": true
+          "price": 50.75,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-21T12:58:34+00:00",
-          "price": 56.0,
-          "inStock": true
+          "price": 50.75,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-21T20:03:33+00:00",
-          "price": 56.0,
-          "inStock": true
+          "price": 50.75,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-22T00:17:42+00:00",
-          "price": 56.0,
-          "inStock": true
+          "price": 50.75,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-22T07:25:12+00:00",
-          "price": 56.0,
-          "inStock": true
+          "price": 50.75,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-22T15:39:18+00:00",
-          "price": 56.0,
-          "inStock": true
+          "price": 49.25,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-22T21:14:48+00:00",
-          "price": 56.0,
-          "inStock": true
+          "price": 49.25,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-23T01:57:27+00:00",
-          "price": 54.0,
-          "inStock": true
+          "price": 49.25,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-23T10:40:25+00:00",
-          "price": 54.0,
-          "inStock": true
+          "price": 49.0,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-23T22:13:45+00:00",
-          "price": 54.0,
-          "inStock": true
+          "price": 49.0,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-24T06:21:39+00:00",
-          "price": 54.0,
-          "inStock": true
+          "price": 48.0,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-24T18:15:48+00:00",
-          "price": 53.0,
-          "inStock": true
+          "price": 48.0,
+          "inStock": false
         },
         {
           "checkedAt": "2026-11-25T02:45:28+00:00",
-          "price": 53.0,
+          "price": 48.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-25T12:42:25+00:00",
-          "price": 53.0,
+          "price": 48.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-25T21:58:44+00:00",
-          "price": 53.0,
+          "price": 48.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-26T04:06:30+00:00",
-          "price": 53.0,
+          "price": 47.25,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-26T13:48:26+00:00",
-          "price": 50.0,
+          "price": 47.25,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-26T22:56:15+00:00",
-          "price": 50.0,
+          "price": 47.25,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-27T04:57:04+00:00",
-          "price": 50.0,
+          "price": 47.25,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-27T14:57:11+00:00",
-          "price": 50.0,
+          "price": 44.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-27T23:24:14+00:00",
-          "price": 50.0,
+          "price": 44.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-28T04:56:41+00:00",
-          "price": 50.0,
+          "price": 44.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-28T14:06:58+00:00",
-          "price": 53.5,
+          "price": 44.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-28T21:41:34+00:00",
-          "price": 53.5,
+          "price": 44.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-29T02:37:42+00:00",
-          "price": 53.5,
+          "price": 48.5,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-29T10:57:05+00:00",
-          "price": 53.5,
+          "price": 48.5,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-29T19:10:58+00:00",
-          "price": 53.5,
+          "price": 48.5,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-30T01:18:00+00:00",
-          "price": 53.5,
+          "price": 48.5,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-30T10:33:01+00:00",
-          "price": 50.5,
+          "price": 45.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-11-30T23:39:38+00:00",
-          "price": 50.5,
+          "price": 45.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-01T12:11:04+00:00",
-          "price": 50.5,
+          "price": 45.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-02T10:46:10+00:00",
-          "price": 50.5,
+          "price": 48.25,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-03T13:18:10+00:00",
-          "price": 54.5,
+          "price": 48.25,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-04T08:23:02+00:00",
-          "price": 54.5,
+          "price": 49.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-04T17:23:53+00:00",
-          "price": 54.5,
+          "price": 49.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-05T00:09:08+00:00",
-          "price": 54.5,
+          "price": 49.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-05T07:33:54+00:00",
-          "price": 52.5,
+          "price": 49.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-05T16:33:50+00:00",
-          "price": 52.5,
+          "price": 48.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-05T22:48:49+00:00",
-          "price": 52.5,
+          "price": 48.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-06T03:53:22+00:00",
-          "price": 52.5,
-          "inStock": false
+          "price": 48.0,
+          "inStock": true
         },
         {
           "checkedAt": "2026-12-06T13:18:21+00:00",
-          "price": 52.5,
-          "inStock": false
+          "price": 48.0,
+          "inStock": true
         },
         {
           "checkedAt": "2026-12-06T21:28:42+00:00",
-          "price": 52.5,
+          "price": 48.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-07T02:52:31+00:00",
-          "price": 52.5,
+          "price": 48.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-07T13:06:42+00:00",
-          "price": 52.5,
+          "price": 44.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-08T02:55:47+00:00",
-          "price": 52.5,
+          "price": 44.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-08T14:13:53+00:00",
-          "price": 52.5,
+          "price": 44.0,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-09T00:57:19+00:00",
-          "price": 52.5,
+          "price": 42.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-09T12:40:19+00:00",
-          "price": 52.5,
+          "price": 42.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-10T03:37:23+00:00",
-          "price": 52.5,
+          "price": 42.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-10T18:52:28+00:00",
-          "price": 52.5,
+          "price": 42.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-11T09:42:08+00:00",
-          "price": 52.5,
+          "price": 42.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-12T02:51:20+00:00",
-          "price": 52.5,
+          "price": 42.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-12T17:59:32+00:00",
-          "price": 37.0,
+          "price": 33.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-13T07:30:35+00:00",
-          "price": 37.0,
+          "price": 33.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-13T23:05:48+00:00",
-          "price": 37.0,
+          "price": 33.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-14T10:39:53+00:00",
-          "price": 37.0,
+          "price": 33.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-15T07:56:36+00:00",
-          "price": 37.0,
+          "price": 33.75,
           "inStock": false
         },
         {
           "checkedAt": "2026-12-16T03:40:23+00:00",
-          "price": 37.0,
+          "price": 33.75,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 36.75,
           "inStock": false
         }
       ]
@@ -4492,7 +4114,7 @@
       "price": 39.0,
       "inStock": false,
       "firstSeen": "2026-11-14T12:58:06+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/1704/1809/files/722644_in_1000x1000_b3ad6135-ce0d-49f7-be32-3942899747b0.jpg?v=1794334349",
       "eligible": false,
@@ -4916,6 +4538,449 @@
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 39.0,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 39.0,
+          "inStock": false
+        }
+      ]
+    },
+    {
+      "id": "838c8ebd2c12b419e101",
+      "storeId": "enter-the-battlefield",
+      "title": "Nico Robin (010) (Alternate Art) (EB05-010) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
+      "variant": "Near Mint",
+      "condition": "Near Mint",
+      "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606728875",
+      "currency": "CAD",
+      "price": 40.5,
+      "inStock": false,
+      "firstSeen": "2026-11-14T13:01:20+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
+      "stale": false,
+      "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
+      "eligible": false,
+      "belowThreshold": false,
+      "previousPrice": 37.0,
+      "minPrice": 37.0,
+      "changed": true,
+      "dropAmount": null,
+      "history": [
+        {
+          "checkedAt": "2026-11-14T13:01:20+00:00",
+          "price": 63.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-14T13:04:29+00:00",
+          "price": 63.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-14T18:43:01+00:00",
+          "price": 63.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-14T22:44:50+00:00",
+          "price": 63.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-15T02:35:23+00:00",
+          "price": 60.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-15T09:52:12+00:00",
+          "price": 60.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-15T17:01:25+00:00",
+          "price": 60.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-15T21:43:31+00:00",
+          "price": 60.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-16T01:56:30+00:00",
+          "price": 58.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-16T09:31:12+00:00",
+          "price": 58.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-16T19:49:17+00:00",
+          "price": 58.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-17T02:54:40+00:00",
+          "price": 58.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-17T11:43:28+00:00",
+          "price": 58.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-17T20:49:14+00:00",
+          "price": 58.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-18T02:51:27+00:00",
+          "price": 58.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-18T11:30:24+00:00",
+          "price": 57.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-18T19:34:18+00:00",
+          "price": 57.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-19T01:27:24+00:00",
+          "price": 57.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-19T09:28:32+00:00",
+          "price": 57.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-19T18:38:44+00:00",
+          "price": 57.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-20T00:54:00+00:00",
+          "price": 56.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-20T08:27:43+00:00",
+          "price": 56.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-20T17:15:03+00:00",
+          "price": 56.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-20T23:19:38+00:00",
+          "price": 56.5,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-21T04:16:04+00:00",
+          "price": 56.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-21T12:58:34+00:00",
+          "price": 56.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-21T20:03:33+00:00",
+          "price": 56.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-22T00:17:42+00:00",
+          "price": 56.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-22T07:25:12+00:00",
+          "price": 56.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-22T15:39:18+00:00",
+          "price": 56.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-22T21:14:48+00:00",
+          "price": 56.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-23T01:57:27+00:00",
+          "price": 54.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-23T10:40:25+00:00",
+          "price": 54.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-23T22:13:45+00:00",
+          "price": 54.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-24T06:21:39+00:00",
+          "price": 54.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-24T18:15:48+00:00",
+          "price": 53.0,
+          "inStock": true
+        },
+        {
+          "checkedAt": "2026-11-25T02:45:28+00:00",
+          "price": 53.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-25T12:42:25+00:00",
+          "price": 53.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-25T21:58:44+00:00",
+          "price": 53.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-26T04:06:30+00:00",
+          "price": 53.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-26T13:48:26+00:00",
+          "price": 50.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-26T22:56:15+00:00",
+          "price": 50.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-27T04:57:04+00:00",
+          "price": 50.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-27T14:57:11+00:00",
+          "price": 50.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-27T23:24:14+00:00",
+          "price": 50.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-28T04:56:41+00:00",
+          "price": 50.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-28T14:06:58+00:00",
+          "price": 53.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-28T21:41:34+00:00",
+          "price": 53.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-29T02:37:42+00:00",
+          "price": 53.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-29T10:57:05+00:00",
+          "price": 53.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-29T19:10:58+00:00",
+          "price": 53.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-30T01:18:00+00:00",
+          "price": 53.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-30T10:33:01+00:00",
+          "price": 50.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-11-30T23:39:38+00:00",
+          "price": 50.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-01T12:11:04+00:00",
+          "price": 50.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-02T10:46:10+00:00",
+          "price": 50.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-03T13:18:10+00:00",
+          "price": 54.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-04T08:23:02+00:00",
+          "price": 54.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-04T17:23:53+00:00",
+          "price": 54.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-05T00:09:08+00:00",
+          "price": 54.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-05T07:33:54+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-05T16:33:50+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-05T22:48:49+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-06T03:53:22+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-06T13:18:21+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-06T21:28:42+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-07T02:52:31+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-07T13:06:42+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-08T02:55:47+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-08T14:13:53+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-09T00:57:19+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-09T12:40:19+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-10T03:37:23+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-10T18:52:28+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-11T09:42:08+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-12T02:51:20+00:00",
+          "price": 52.5,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-12T17:59:32+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-13T07:30:35+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-13T23:05:48+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-14T10:39:53+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-15T07:56:36+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T03:40:23+00:00",
+          "price": 37.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 40.5,
+          "inStock": false
         }
       ]
     },
@@ -4927,18 +4992,18 @@
       "condition": "Near Mint",
       "url": "https://deckoutgaming.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=56883025215860",
       "currency": "CAD",
-      "price": 42.49,
+      "price": 41.09,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-16T03:40:23+00:00",
+      "lastSeen": "2026-12-16T14:50:35+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 42.49,
-      "minPrice": 42.49,
-      "changed": false,
-      "dropAmount": null,
+      "minPrice": 41.09,
+      "changed": true,
+      "dropAmount": 1.4,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -5288,6 +5353,11 @@
         {
           "checkedAt": "2026-12-16T03:40:23+00:00",
           "price": 42.49,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-16T14:50:35+00:00",
+          "price": 41.09,
           "inStock": false
         }
       ]
