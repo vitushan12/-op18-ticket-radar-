@@ -15,7 +15,7 @@
     "priceBasis": "Card price before shipping and tax; only confirmed in-stock variants count."
   },
   "meta": {
-    "lastChecked": "2026-12-17T09:39:09+00:00",
+    "lastChecked": "2026-12-17T16:02:36+00:00",
     "successfulStores": 7,
     "totalStores": 8,
     "matchingOffers": 1,
@@ -28,7 +28,7 @@
       "id": "enter-the-battlefield",
       "name": "Enter The Battlefield",
       "url": "https://enterthebattlefield.ca",
-      "checkedAt": "2026-12-17T09:39:09+00:00",
+      "checkedAt": "2026-12-17T16:02:36+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (5 variant(s))",
       "offers": [
@@ -45,7 +45,7 @@
       "id": "401-games",
       "name": "401 Games",
       "url": "https://store.401games.ca",
-      "checkedAt": "2026-12-17T09:39:09+00:00",
+      "checkedAt": "2026-12-17T16:02:36+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (2 variant(s))",
       "offers": [
@@ -59,7 +59,7 @@
       "id": "face-to-face",
       "name": "Face to Face Games",
       "url": "https://facetofacegames.com",
-      "checkedAt": "2026-12-17T09:39:09+00:00",
+      "checkedAt": "2026-12-17T16:02:36+00:00",
       "status": "no_match",
       "message": "No exact alternate-art EB05-010 listing found in bounded search",
       "offers": [],
@@ -70,7 +70,7 @@
       "id": "hobbiesville",
       "name": "Hobbiesville",
       "url": "https://hobbiesville.com",
-      "checkedAt": "2026-12-17T09:39:09+00:00",
+      "checkedAt": "2026-12-17T16:02:36+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (3 variant(s))",
       "offers": [
@@ -85,7 +85,7 @@
       "id": "kanzen-games",
       "name": "Kanzen Games",
       "url": "https://kanzengames.com",
-      "checkedAt": "2026-12-17T09:39:09+00:00",
+      "checkedAt": "2026-12-17T16:02:36+00:00",
       "status": "no_match",
       "message": "No exact alternate-art EB05-010 listing found in bounded search",
       "offers": [],
@@ -96,7 +96,7 @@
       "id": "deck-out-gaming",
       "name": "Deck Out Gaming",
       "url": "https://deckoutgaming.ca",
-      "checkedAt": "2026-12-17T09:39:09+00:00",
+      "checkedAt": "2026-12-17T16:02:36+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (4 variant(s))",
       "offers": [
@@ -112,7 +112,7 @@
       "id": "hairy-tarantula",
       "name": "Hairy Tarantula",
       "url": "https://hairyt.com",
-      "checkedAt": "2026-12-17T09:39:09+00:00",
+      "checkedAt": "2026-12-17T16:02:36+00:00",
       "status": "no_match",
       "message": "No exact alternate-art EB05-010 listing found in bounded search",
       "offers": [],
@@ -123,7 +123,7 @@
       "id": "dollys",
       "name": "Dolly's",
       "url": "https://dollys.ca",
-      "checkedAt": "2026-12-17T09:39:09+00:00",
+      "checkedAt": "2026-12-17T16:02:36+00:00",
       "status": "error",
       "message": "Public store check unavailable (HTTP 404); price/stock unverified",
       "offers": [],
@@ -151,15 +151,15 @@
       "price": 40.59,
       "inStock": true,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": true,
       "belowThreshold": true,
-      "previousPrice": 41.09,
+      "previousPrice": 40.59,
       "minPrice": 40.59,
-      "changed": true,
-      "dropAmount": 0.5,
+      "changed": false,
+      "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -530,6 +530,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 40.59,
           "inStock": true
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 40.59,
+          "inStock": true
         }
       ]
     },
@@ -544,7 +549,7 @@
       "price": 12.0,
       "inStock": false,
       "firstSeen": "2026-12-12T17:59:32+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
@@ -603,6 +608,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 12.0,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 12.0,
+          "inStock": false
         }
       ]
     },
@@ -617,7 +627,7 @@
       "price": 20.0,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
@@ -1056,6 +1066,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 20.0,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 20.0,
+          "inStock": false
         }
       ]
     },
@@ -1070,15 +1085,15 @@
       "price": 20.29,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 20.59,
+      "previousPrice": 20.29,
       "minPrice": 20.29,
-      "changed": true,
-      "dropAmount": 0.3,
+      "changed": false,
+      "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -1449,6 +1464,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 20.29,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 20.29,
+          "inStock": false
         }
       ]
     },
@@ -1463,15 +1483,15 @@
       "price": 23.56,
       "inStock": false,
       "firstSeen": "2026-11-18T02:51:27+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 23.89,
+      "previousPrice": 23.56,
       "minPrice": 21.94,
-      "changed": true,
-      "dropAmount": 0.33,
+      "changed": false,
+      "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-18T02:51:27+00:00",
@@ -1832,6 +1852,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 23.56,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 23.56,
+          "inStock": false
         }
       ]
     },
@@ -1846,7 +1871,7 @@
       "price": 24.0,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
@@ -2285,6 +2310,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 24.0,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 24.0,
+          "inStock": false
         }
       ]
     },
@@ -2299,7 +2329,7 @@
       "price": 26.65,
       "inStock": false,
       "firstSeen": "2026-11-19T01:27:24+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/1704/1809/files/722644_in_1000x1000_b3ad6135-ce0d-49f7-be32-3942899747b0.jpg?v=1794334349",
       "eligible": false,
@@ -2653,6 +2683,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 26.65,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 26.65,
+          "inStock": false
         }
       ]
     },
@@ -2667,15 +2702,15 @@
       "price": 28.39,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 28.79,
+      "previousPrice": 28.39,
       "minPrice": 28.39,
-      "changed": true,
-      "dropAmount": 0.4,
+      "changed": false,
+      "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -3046,6 +3081,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 28.39,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 28.39,
+          "inStock": false
         }
       ]
     },
@@ -3060,15 +3100,15 @@
       "price": 30.81,
       "inStock": false,
       "firstSeen": "2026-11-18T02:51:27+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 31.24,
+      "previousPrice": 30.81,
       "minPrice": 28.69,
-      "changed": true,
-      "dropAmount": 0.43,
+      "changed": false,
+      "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-18T02:51:27+00:00",
@@ -3429,6 +3469,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 30.81,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 30.81,
+          "inStock": false
         }
       ]
     },
@@ -3443,15 +3488,15 @@
       "price": 32.0,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 32.5,
+      "previousPrice": 32.0,
       "minPrice": 29.5,
-      "changed": true,
-      "dropAmount": 0.5,
+      "changed": false,
+      "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-14T13:01:20+00:00",
@@ -3882,6 +3927,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 32.0,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 32.0,
+          "inStock": false
         }
       ]
     },
@@ -3896,15 +3946,15 @@
       "price": 34.49,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 34.99,
+      "previousPrice": 34.49,
       "minPrice": 34.49,
-      "changed": true,
-      "dropAmount": 0.5,
+      "changed": false,
+      "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -4275,6 +4325,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 34.49,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 34.49,
+          "inStock": false
         }
       ]
     },
@@ -4289,15 +4344,15 @@
       "price": 36.25,
       "inStock": false,
       "firstSeen": "2026-11-18T02:51:27+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 36.75,
+      "previousPrice": 36.25,
       "minPrice": 33.75,
-      "changed": true,
-      "dropAmount": 0.5,
+      "changed": false,
+      "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-18T02:51:27+00:00",
@@ -4658,6 +4713,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 36.25,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 36.25,
+          "inStock": false
         }
       ]
     },
@@ -4672,15 +4732,15 @@
       "price": 40.0,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
       "belowThreshold": false,
-      "previousPrice": 40.5,
+      "previousPrice": 40.0,
       "minPrice": 37.0,
-      "changed": true,
-      "dropAmount": 0.5,
+      "changed": false,
+      "dropAmount": null,
       "history": [
         {
           "checkedAt": "2026-11-14T13:01:20+00:00",
@@ -5111,6 +5171,11 @@
           "checkedAt": "2026-12-17T09:39:09+00:00",
           "price": 40.0,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
+          "price": 40.0,
+          "inStock": false
         }
       ]
     },
@@ -5125,7 +5190,7 @@
       "price": 41.0,
       "inStock": false,
       "firstSeen": "2026-11-14T12:58:06+00:00",
-      "lastSeen": "2026-12-17T09:39:09+00:00",
+      "lastSeen": "2026-12-17T16:02:36+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/1704/1809/files/722644_in_1000x1000_b3ad6135-ce0d-49f7-be32-3942899747b0.jpg?v=1794334349",
       "eligible": false,
@@ -5567,6 +5632,11 @@
         },
         {
           "checkedAt": "2026-12-17T09:39:09+00:00",
+          "price": 41.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-17T16:02:36+00:00",
           "price": 41.0,
           "inStock": false
         }
