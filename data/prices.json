@@ -15,7 +15,7 @@
     "priceBasis": "Card price before shipping and tax; only confirmed in-stock variants count."
   },
   "meta": {
-    "lastChecked": "2026-12-17T23:51:11+00:00",
+    "lastChecked": "2026-12-18T05:07:53+00:00",
     "successfulStores": 7,
     "totalStores": 8,
     "matchingOffers": 1,
@@ -28,7 +28,7 @@
       "id": "enter-the-battlefield",
       "name": "Enter The Battlefield",
       "url": "https://enterthebattlefield.ca",
-      "checkedAt": "2026-12-17T23:51:11+00:00",
+      "checkedAt": "2026-12-18T05:07:53+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (5 variant(s))",
       "offers": [
@@ -45,7 +45,7 @@
       "id": "401-games",
       "name": "401 Games",
       "url": "https://store.401games.ca",
-      "checkedAt": "2026-12-17T23:51:11+00:00",
+      "checkedAt": "2026-12-18T05:07:53+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (2 variant(s))",
       "offers": [
@@ -59,7 +59,7 @@
       "id": "face-to-face",
       "name": "Face to Face Games",
       "url": "https://facetofacegames.com",
-      "checkedAt": "2026-12-17T23:51:11+00:00",
+      "checkedAt": "2026-12-18T05:07:53+00:00",
       "status": "no_match",
       "message": "No exact alternate-art EB05-010 listing found in bounded search",
       "offers": [],
@@ -70,7 +70,7 @@
       "id": "hobbiesville",
       "name": "Hobbiesville",
       "url": "https://hobbiesville.com",
-      "checkedAt": "2026-12-17T23:51:11+00:00",
+      "checkedAt": "2026-12-18T05:07:53+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (3 variant(s))",
       "offers": [
@@ -85,7 +85,7 @@
       "id": "kanzen-games",
       "name": "Kanzen Games",
       "url": "https://kanzengames.com",
-      "checkedAt": "2026-12-17T23:51:11+00:00",
+      "checkedAt": "2026-12-18T05:07:53+00:00",
       "status": "no_match",
       "message": "No exact alternate-art EB05-010 listing found in bounded search",
       "offers": [],
@@ -96,7 +96,7 @@
       "id": "deck-out-gaming",
       "name": "Deck Out Gaming",
       "url": "https://deckoutgaming.ca",
-      "checkedAt": "2026-12-17T23:51:11+00:00",
+      "checkedAt": "2026-12-18T05:07:53+00:00",
       "status": "ok",
       "message": "CAD and exact card variants verified (4 variant(s))",
       "offers": [
@@ -112,7 +112,7 @@
       "id": "hairy-tarantula",
       "name": "Hairy Tarantula",
       "url": "https://hairyt.com",
-      "checkedAt": "2026-12-17T23:51:11+00:00",
+      "checkedAt": "2026-12-18T05:07:53+00:00",
       "status": "no_match",
       "message": "No exact alternate-art EB05-010 listing found in bounded search",
       "offers": [],
@@ -123,7 +123,7 @@
       "id": "dollys",
       "name": "Dolly's",
       "url": "https://dollys.ca",
-      "checkedAt": "2026-12-17T23:51:11+00:00",
+      "checkedAt": "2026-12-18T05:07:53+00:00",
       "status": "error",
       "message": "Public store check unavailable (HTTP 404); price/stock unverified",
       "offers": [],
@@ -148,18 +148,18 @@
       "condition": "Near Mint",
       "url": "https://deckoutgaming.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=56883025215860",
       "currency": "CAD",
-      "price": 40.59,
+      "price": 40.09,
       "inStock": true,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": true,
       "belowThreshold": true,
       "previousPrice": 40.59,
-      "minPrice": 40.59,
-      "changed": false,
-      "dropAmount": null,
+      "minPrice": 40.09,
+      "changed": true,
+      "dropAmount": 0.5,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -545,6 +545,11 @@
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 40.59,
           "inStock": true
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 40.09,
+          "inStock": true
         }
       ]
     },
@@ -559,7 +564,7 @@
       "price": 12.0,
       "inStock": false,
       "firstSeen": "2026-12-12T17:59:32+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
@@ -633,6 +638,11 @@
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 12.0,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 12.0,
+          "inStock": false
         }
       ]
     },
@@ -644,18 +654,18 @@
       "condition": "Heavily Played",
       "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606827179",
       "currency": "CAD",
-      "price": 20.0,
+      "price": 19.5,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 20.0,
       "minPrice": 10.0,
-      "changed": false,
-      "dropAmount": null,
+      "changed": true,
+      "dropAmount": 0.5,
       "history": [
         {
           "checkedAt": "2026-11-14T13:01:20+00:00",
@@ -1100,6 +1110,11 @@
         {
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 20.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 19.5,
           "inStock": false
         }
       ]
@@ -1112,18 +1127,18 @@
       "condition": "Heavily Played",
       "url": "https://deckoutgaming.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=56883025314164",
       "currency": "CAD",
-      "price": 20.29,
+      "price": 20.09,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 20.29,
-      "minPrice": 20.29,
-      "changed": false,
-      "dropAmount": null,
+      "minPrice": 20.09,
+      "changed": true,
+      "dropAmount": 0.2,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -1508,6 +1523,11 @@
         {
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 20.29,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 20.09,
           "inStock": false
         }
       ]
@@ -1520,18 +1540,18 @@
       "condition": "MP",
       "url": "https://hobbiesville.com/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=50685878599818",
       "currency": "CAD",
-      "price": 23.56,
+      "price": 23.4,
       "inStock": false,
       "firstSeen": "2026-11-18T02:51:27+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 23.56,
       "minPrice": 21.94,
-      "changed": false,
-      "dropAmount": null,
+      "changed": true,
+      "dropAmount": 0.16,
       "history": [
         {
           "checkedAt": "2026-11-18T02:51:27+00:00",
@@ -1906,6 +1926,11 @@
         {
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 23.56,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 23.4,
           "inStock": false
         }
       ]
@@ -1918,18 +1943,18 @@
       "condition": "Moderately Played",
       "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606794411",
       "currency": "CAD",
-      "price": 24.0,
+      "price": 23.5,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 24.0,
       "minPrice": 22.0,
-      "changed": false,
-      "dropAmount": null,
+      "changed": true,
+      "dropAmount": 0.5,
       "history": [
         {
           "checkedAt": "2026-11-14T13:01:20+00:00",
@@ -2374,6 +2399,11 @@
         {
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 24.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 23.5,
           "inStock": false
         }
       ]
@@ -2386,18 +2416,18 @@
       "condition": "MP",
       "url": "https://store.401games.ca/products/nico-robin-010-alternate-art-eb05-010-leader?variant=68354470740155",
       "currency": "CAD",
-      "price": 26.65,
+      "price": 26.0,
       "inStock": false,
       "firstSeen": "2026-11-19T01:27:24+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/1704/1809/files/722644_in_1000x1000_b3ad6135-ce0d-49f7-be32-3942899747b0.jpg?v=1794334349",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 26.65,
       "minPrice": 25.35,
-      "changed": false,
-      "dropAmount": null,
+      "changed": true,
+      "dropAmount": 0.65,
       "history": [
         {
           "checkedAt": "2026-11-19T01:27:24+00:00",
@@ -2757,6 +2787,11 @@
         {
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 26.65,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 26.0,
           "inStock": false
         }
       ]
@@ -2769,18 +2804,18 @@
       "condition": "Moderately Played",
       "url": "https://deckoutgaming.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=56883025281396",
       "currency": "CAD",
-      "price": 28.39,
+      "price": 28.09,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 28.39,
-      "minPrice": 28.39,
-      "changed": false,
-      "dropAmount": null,
+      "minPrice": 28.09,
+      "changed": true,
+      "dropAmount": 0.3,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -3165,6 +3200,11 @@
         {
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 28.39,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 28.09,
           "inStock": false
         }
       ]
@@ -3177,18 +3217,18 @@
       "condition": "LP",
       "url": "https://hobbiesville.com/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=50685878567050",
       "currency": "CAD",
-      "price": 30.81,
+      "price": 30.6,
       "inStock": false,
       "firstSeen": "2026-11-18T02:51:27+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 30.81,
       "minPrice": 28.69,
-      "changed": false,
-      "dropAmount": null,
+      "changed": true,
+      "dropAmount": 0.21,
       "history": [
         {
           "checkedAt": "2026-11-18T02:51:27+00:00",
@@ -3563,6 +3603,11 @@
         {
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 30.81,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 30.6,
           "inStock": false
         }
       ]
@@ -3575,18 +3620,18 @@
       "condition": "Lightly Played",
       "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606761643",
       "currency": "CAD",
-      "price": 32.0,
+      "price": 31.5,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 32.0,
       "minPrice": 29.5,
-      "changed": false,
-      "dropAmount": null,
+      "changed": true,
+      "dropAmount": 0.5,
       "history": [
         {
           "checkedAt": "2026-11-14T13:01:20+00:00",
@@ -4031,6 +4076,11 @@
         {
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 32.0,
+          "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 31.5,
           "inStock": false
         }
       ]
@@ -4043,18 +4093,18 @@
       "condition": "Lightly Played",
       "url": "https://deckoutgaming.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=56883025248628",
       "currency": "CAD",
-      "price": 34.49,
+      "price": 34.09,
       "inStock": false,
       "firstSeen": "2026-11-17T11:43:28+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0320/2059/4827/files/722644.jpg?v=1794852850",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 34.49,
-      "minPrice": 34.49,
-      "changed": false,
-      "dropAmount": null,
+      "minPrice": 34.09,
+      "changed": true,
+      "dropAmount": 0.4,
       "history": [
         {
           "checkedAt": "2026-11-17T11:43:28+00:00",
@@ -4440,6 +4490,11 @@
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 34.49,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 34.09,
+          "inStock": false
         }
       ]
     },
@@ -4451,18 +4506,18 @@
       "condition": "NM",
       "url": "https://hobbiesville.com/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=50685878534282",
       "currency": "CAD",
-      "price": 36.25,
+      "price": 36.0,
       "inStock": false,
       "firstSeen": "2026-11-18T02:51:27+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0261/9795/0486/files/722644_6e94c0e9-c092-4e8e-97ee-d2b8167bfefc.jpg?v=1794281062",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 36.25,
       "minPrice": 33.75,
-      "changed": false,
-      "dropAmount": null,
+      "changed": true,
+      "dropAmount": 0.25,
       "history": [
         {
           "checkedAt": "2026-11-18T02:51:27+00:00",
@@ -4838,6 +4893,11 @@
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 36.25,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 36.0,
+          "inStock": false
         }
       ]
     },
@@ -4849,18 +4909,18 @@
       "condition": "Near Mint",
       "url": "https://enterthebattlefield.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=48123606728875",
       "currency": "CAD",
-      "price": 40.0,
+      "price": 39.5,
       "inStock": false,
       "firstSeen": "2026-11-14T13:01:20+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/0496/0098/7297/files/722644_2f837d62-ca7d-4ee1-8029-b2f29584e61d.jpg?v=1793846009",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 40.0,
       "minPrice": 37.0,
-      "changed": false,
-      "dropAmount": null,
+      "changed": true,
+      "dropAmount": 0.5,
       "history": [
         {
           "checkedAt": "2026-11-14T13:01:20+00:00",
@@ -5306,6 +5366,11 @@
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 40.0,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 39.5,
+          "inStock": false
         }
       ]
     },
@@ -5317,18 +5382,18 @@
       "condition": "NM",
       "url": "https://store.401games.ca/products/nico-robin-010-alternate-art-eb05-010-leader?variant=67788269322427",
       "currency": "CAD",
-      "price": 41.0,
+      "price": 40.0,
       "inStock": false,
       "firstSeen": "2026-11-14T12:58:06+00:00",
-      "lastSeen": "2026-12-17T23:51:11+00:00",
+      "lastSeen": "2026-12-18T05:07:53+00:00",
       "stale": false,
       "image": "//cdn.shopify.com/s/files/1/1704/1809/files/722644_in_1000x1000_b3ad6135-ce0d-49f7-be32-3942899747b0.jpg?v=1794334349",
       "eligible": false,
       "belowThreshold": false,
       "previousPrice": 41.0,
       "minPrice": 39.0,
-      "changed": false,
-      "dropAmount": null,
+      "changed": true,
+      "dropAmount": 1.0,
       "history": [
         {
           "checkedAt": "2026-11-14T12:58:06+00:00",
@@ -5779,11 +5844,27 @@
           "checkedAt": "2026-12-17T23:51:11+00:00",
           "price": 41.0,
           "inStock": false
+        },
+        {
+          "checkedAt": "2026-12-18T05:07:53+00:00",
+          "price": 40.0,
+          "inStock": false
         }
       ]
     }
   ],
   "alerts": [
+    {
+      "id": "964e7a0a4b3c43f19b56",
+      "offerId": "303d133b04e52eeeb8be",
+      "storeId": "deck-out-gaming",
+      "type": "price_drop",
+      "price": 40.09,
+      "previousPrice": 40.59,
+      "createdAt": "2026-12-18T05:07:53+00:00",
+      "url": "https://deckoutgaming.ca/products/nico-robin-010-alternate-art-eb05-010-extra-booster-one-piece-heroines-edition-vol-2-foil?variant=56883025215860",
+      "message": "Nico Robin EB05-010 alternate art in stock for CA$40.09 before shipping/tax (Near Mint)."
+    },
     {
       "id": "46e85c5b83f781c32f9d",
       "offerId": "303d133b04e52eeeb8be",
